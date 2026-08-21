@@ -789,8 +789,8 @@ document.getElementById('formTambahBarang').addEventListener('submit', async fun
             
             // --- MODIFIKASI URL PROKSI UNTUK GAMBAR BARANG ---
             let proxyImageUrl = publicUrlData.publicUrl.replace(
-                'https://ydxffmteemrtaeenlaal.supabase.co/storage/v1/object/public',
-                'https://asmakwagean.my.id/cdn'
+                'https://hgbgghngbvxyqwugwhrw.supabase.co/storage/v1/object/public',
+                'https://supabase-proxy-clone.sukadownload83.workers.dev/'
             );
             finalImageUrl = proxyImageUrl + "?t=" + Date.now();
 
